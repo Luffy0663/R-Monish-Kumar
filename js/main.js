@@ -193,10 +193,10 @@ const scramblerTarget = document.getElementById('scrambler-text');
 if (scramblerTarget) {
     const scrambler = new TextScramble(scramblerTarget);
     const phrases = [
-        'Cloud Infrastructure Specialist',
-        'Enterprise SharePoint Architect',
-        'M365 Migration Strategist',
-        'Autonomous Edge AI Enthusiast'
+        'MSc Data Science Scholar',
+        'Ex-Cloud Engineer @ LTIMindtree',
+        'SharePoint & M365 Specialist',
+        'Applied AI & Deep Learning Researcher'
     ];
 
     let counter = 0;
@@ -242,19 +242,32 @@ const termBody = document.getElementById('terminal-body');
 
 const COMMANDS = {
     help: `Available commands:
-  - skills      : Print core engineering capabilities
-  - exp         : Show mission deployment overview
-  - clear       : Wipe console buffer
-  - whoami      : Display operator identity
-  - exit        : Reset session`,
-    skills: `Cloud/Infra: SharePoint 2016/2019/SE, M365, AWS, Azure AD
-Languages  : Python, PowerShell, Bash, SQL, C++
-Frameworks : OpenCV, TensorFlow Lite, Git, Docker`,
-    exp: `LTIMindtree (Current) -> Cloud Engineer (SharePoint & M365 Infrastructure)
-AI Research Labs      -> Edge AI Inference & Vision Pipeline Developer`,
-    whoami: `Operator : R Monish Kumar
-Security : LEVEL 5 AUTHORIZED
-Station  : Cloud Infrastructure Operations`,
+  - skills   : Technical arsenal & languages
+  - exp      : Academic & professional trajectory
+  - awards   : National competitions & presentations
+  - certs    : Verified technical accreditations
+  - whoami   : Identity & affiliation details
+  - clear    : Wipe console buffer`,
+    skills: `Cloud & Infra : SharePoint Server, SharePoint Online (M365), AWS Cloud Foundations
+Languages     : Python, Java, C, C++, C#, JavaScript, HTML
+AI & ML       : TensorFlow, GPT-2, Face Recognition, Hand Tracking
+Tools         : Git, Docker, Raspberry Pi, Pygame`,
+    exp: `Current  : MSc Data Science @ St. Claret College, Bengaluru
+Past Role: Cloud Engineer @ LTIMindtree (SharePoint Server & M365 Administration)
+Past Edu : BCA @ St. Joseph's University (2022-2025 | CGPA: 6.96)`,
+    awards: `★ 2nd Place - Data Analytics : Datamaze 2024, Christ University (National Level)
+★ 2nd Place - Programming    : Datamaze 2024, Christ University (National Level)
+★ Conference Presentation    : "Deep Learning Frontiers", ICCTIT St. Joseph's (Mar 2025)
+★ Conference Presentation    : "Exploring Innovations in Deep Learning", Media Nexus-2024`,
+    certs: `★ AWS Academy Cloud Foundations (Sept 2024)
+★ Hands-on AI with TensorFlow (Oct 2023)
+★ AI Types & Fundamentals (Oct 2023)
+★ Cybersecurity Awareness (Aug 2024)
+★ Hospital Management ICU - Infosys (Oct 2024)`,
+    whoami: `Operator   : R Monish Kumar
+Affiliation: St. Claret College (MSc Data Science)
+Background : Former Cloud Engineer (LTIMindtree)
+Location   : Bengaluru, Karnataka, India`,
     clear: ''
 };
 
